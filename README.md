@@ -50,7 +50,7 @@ class AshutoshSharma:
 
 ## 🚀 Featured projects
 
-### 🩺 Explainable, Uncertainty-Aware AI for Diabetic Retinopathy Screening
+### 🩺 Explainable AI for Diabetic Retinopathy Grading with Uncertainty-Aware Referral and Resource-Constrained Prioritization
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![timm](https://img.shields.io/badge/timm-MaxViT-555?style=flat-square) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-Spaces-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 
 > First-author research project (team leader). A leakage-controlled pipeline that grades diabetic retinopathy, estimates its own uncertainty, explains its decisions and triages urgent patients.
@@ -84,7 +84,7 @@ Total test trials             135
 
 - **My contribution:** helped design the circuit (ESP32-S3, motion sensors, buzzer, battery power) and, working with a tailor, the structure of the vest
 
-🔗 [**Project page**](https://github.com/ashutoshsharma-08/VestGuard-Capstone-Project)
+> Code and hardware design are held privately by the capstone team.
 
 ---
 
@@ -126,7 +126,7 @@ Fake news (WELFake)  accuracy   ████████████████
 
 | Year | Title | Venue | Role |
 |:---:|---|---|---|
-| 2026 | Explainable AI for Diabetic Retinopathy Grading with Uncertainty-Aware Referral and Prioritization | IEEE SANKALP 2027 (communicated) | 🥇 First author |
+| 2026 | Explainable AI for Diabetic Retinopathy Grading with Uncertainty-Aware Referral and Resource-Constrained Prioritization | IEEE SANKALP 2027 (communicated) | 🥇 First author |
 | 2025 | [Performance Evaluation of YOLO Variants for Road Pothole Detection](https://ieeexplore.ieee.org/document/11400404) | **IEEE OCIT 2025** | Co-author |
 | 2025 | AI and Future Technologies for Interdisciplinary Learning | National Seminar | Co-author |
 
