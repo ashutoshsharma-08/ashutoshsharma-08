@@ -11,6 +11,7 @@ B.Tech CSE (AI & Data Science), final year · Government Hydro Engineering Colle
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashutosh-sharma-92458a354)
 [![IEEE Paper](https://img.shields.io/badge/IEEE_Xplore-Paper-00629B?style=for-the-badge&logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/document/11400404)
 [![Email](https://img.shields.io/badge/Email-Contact_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ashutosh9015017640@gmail.com)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0005--2988--3542-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0005-2988-3542)
 
 </div>
 
@@ -30,6 +31,7 @@ class AshutoshSharma:
         self.experience = ["Research Intern @ NIT Hamirpur", "AI & ML Intern @ IICT"]
         self.looking_for = "6-month research internship | Jan - Jun 2027"
         self.preparing  = "GATE 2027"
+        self.orcid      = "0009-0005-2988-3542"
 
     def motto(self):
         return "Models that explain themselves, know when they're unsure, and are tested honestly."
@@ -123,6 +125,8 @@ Fake news (WELFake)  accuracy   ████████████████
 | Jun – Jul 2026 | **AI & ML Intern**, IICT, online | Built and deployed the phishing and fake-news detection apps |
 
 ## 📚 Research & publications
+
+**ORCID iD:** [0009-0005-2988-3542](https://orcid.org/0009-0005-2988-3542)
 
 | Year | Title | Venue | Role |
 |:---:|---|---|---|
